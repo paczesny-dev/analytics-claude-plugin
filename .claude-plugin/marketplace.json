@@ -1,0 +1,19 @@
+{
+  "name": "paczesny",
+  "owner": {
+    "name": "Bartek Paczesny",
+    "url": "https://analytics.blonie.cloud"
+  },
+  "plugins": [
+    {
+      "name": "paczesny-analytics",
+      "source": "./paczesny-analytics",
+      "description": "Cookieless behavioral analytics for Next.js — query heatmaps, funnels, journeys, goals, Web Vitals and JS errors from Claude Code via the hosted Paczesny Analytics MCP server.",
+      "version": "1.0.0",
+      "category": "analytics",
+      "tags": ["analytics", "mcp", "nextjs", "cookieless", "paczesny"],
+      "homepage": "https://analytics.blonie.cloud",
+      "license": "MIT"
+    }
+  ]
+}

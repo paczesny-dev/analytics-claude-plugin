@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "paczesny-analytics": {
+      "type": "http",
+      "url": "https://analytics.blonie.cloud/api/mcp/streamable-http",
+      "headers": {
+        "Authorization": "Bearer ${PACZESNY_API_KEY}"
+      }
+    }
+  }
+}

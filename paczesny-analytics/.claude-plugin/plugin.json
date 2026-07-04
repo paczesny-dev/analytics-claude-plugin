@@ -1,0 +1,12 @@
+{
+  "name": "paczesny-analytics",
+  "version": "1.0.0",
+  "description": "Paczesny Analytics MCP server — query your cookieless analytics (heatmaps, funnels, journeys, goals, Web Vitals, errors) from Claude Code using a per-site API key.",
+  "author": {
+    "name": "Bartek Paczesny",
+    "url": "https://analytics.blonie.cloud"
+  },
+  "homepage": "https://analytics.blonie.cloud",
+  "license": "MIT",
+  "keywords": ["analytics", "mcp", "nextjs", "cookieless"]
+}
